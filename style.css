@@ -1,0 +1,208 @@
+ *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#050505;
+    color:white;
+    font-family:Arial,sans-serif;
+}
+.navbar{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+}
+.logo{
+    font-size: 28px;
+    font-weight: bold;
+    color: cyan;
+    text-shadow: 0 0 15px cyan;
+}
+nav{
+    display: flex;
+    gap: 300px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition:  0.3s;
+}
+nav a:hover{
+    color: cyan;
+    text-shadow: 0 0 15px cyan;
+}
+
+
+.particle{
+
+    position:absolute;
+
+    width:5px;
+    height:5px;
+
+    background:cyan;
+
+    border-radius:50%;
+
+    box-shadow:0 0 15px cyan;
+
+    animation:move linear infinite;
+
+}
+
+
+@keyframes move{
+
+0%{
+    transform:translateY(0);
+    opacity:0;
+}
+
+
+50%{
+    opacity:1;
+}
+
+
+100%{
+    transform:translateY(-200px);
+    opacity:0;
+}
+
+}
+
+/* Hero Section */
+.hero{
+    width:90%;
+    margin:auto;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    
+    position:relative;
+    overflow:hidden;
+}
+
+
+
+/* Text */
+.hero-text{
+    width:50%;
+}
+
+.hero-text h1{
+    font-size:70px;
+    color:cyan;
+    text-shadow:0 0 20px cyan;
+}
+
+.hero-text h2{
+    font-size:40px;
+}
+
+.hero-text p{
+    font-size:18px;
+    color:#ccc;
+    line-height:30px;
+}
+
+
+button{
+    margin-top:20px;
+    padding:15px 40px;
+    border:none;
+    border-radius:30px;
+    background:cyan;
+    cursor:pointer;
+    font-size:18px;
+    box-shadow:0 0 20px cyan;
+}
+
+
+/* Image Container */
+.hero-image{
+    width:45%;
+    height:600px;
+
+    position:relative;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+
+/* Common Image */
+.hero-image img{
+    position:absolute;
+    max-width:100%;
+}
+
+
+/* Main Robot */
+.cyborg{
+    width:420px;
+    z-index:5;
+
+    filter:drop-shadow(0 0 35px cyan);
+
+    animation:float 3s ease-in-out infinite;
+}
+
+
+/* HUD */
+.hud{
+    width:500px;
+    z-index:2;
+    opacity:0.5;
+}
+
+
+/* Hologram */
+.hologram{
+    width:350px;
+    bottom:40px;
+    z-index:3;
+}
+
+
+/* Neon */
+.neon{
+    width:600px;
+    opacity:0.3;
+    z-index:1;
+}
+
+
+/* Lines */
+.lines{
+    width:600px;
+    opacity:0.2;
+    z-index:0;
+}
+
+
+/* Animation */
+@keyframes float{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-20px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
