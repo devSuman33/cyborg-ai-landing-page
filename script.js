@@ -80,4 +80,8 @@ buttons.forEach(btn=>{
     });
 
 
+<<<<<<< HEAD
 });
+=======
+});
+>>>>>>> cf02ab5 (Update Cyborg AI project)
